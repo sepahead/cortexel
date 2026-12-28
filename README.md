@@ -6,8 +6,6 @@
   </picture>
 </p>
 
-<p align="center"><a href="assets/archive/logos/README.md">Logo design archive</a></p>
-
 # Cortexel
 
 [![CI](https://github.com/sepahead/cortexel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sepahead/cortexel/actions/workflows/ci.yml)
