@@ -96,7 +96,8 @@
       "when": "agent-index.json or a path it names changes",
       "command": "bunx vitest run test/agentIndex.test.ts",
       "cost": "fast"
-    }
+    },
+    {"id": "zoom-figures", "when": "README.md, a README figure source, assets/zoom.svg or assets/figures/ changes", "command": "python3 -IBS scripts/zoom_figures.py --check", "cost": "fast"}
   ],
   "generated": [
     {
@@ -114,7 +115,8 @@
     {
       "path": "docs/audit/nest-example-coverage.v3.json",
       "regenerate": "scripts/generate-nest-example-visualization-coverage-v3.ts; bun run check:nest-audit checks it"
-    }
+    },
+    {"path": "assets/figures/", "regenerate": "python3 scripts/zoom_figures.py --write (needs rsvg-convert and Pillow); README zoom buttons open these opaque PNGs"}
   ],
   "frozen": [],
   "ecosystem": [

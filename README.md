@@ -87,6 +87,8 @@ visibility, accessibility effectiveness, or artifact-bound table cells. See
   <img alt="Diagram of the Cortexel pipeline: twelve fail-closed stages from raw JSON request to deterministic SVG and a digest-bound FigureArtifactV1, with one structured-error channel feeding the agent repair loop" src="docs/diagrams/pipeline.svg" width="760">
 </p>
 
+<p align="center"><a href="https://raw.githubusercontent.com/sepahead/cortexel/main/assets/figures/pipeline.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a></p>
+
 Architecture diagrams (custom SVG, brand palette):
 
 - [`docs/diagrams/pipeline.svg`](./docs/diagrams/pipeline.svg) — the twelve fail-closed stages from raw request to honest figure artifact;
