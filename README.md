@@ -82,17 +82,20 @@ visibility, accessibility effectiveness, or artifact-bound table cells. See
 [`docs/OUTPUT_AUTHORITY.md`](./docs/OUTPUT_AUTHORITY.md).
 
 <p align="center">
-  <img alt="Diagram of the Cortexel pipeline: twelve fail-closed stages from raw JSON request to deterministic SVG and a digest-bound FigureArtifactV1, with one structured-error channel feeding the agent repair loop" src="docs/diagrams/pipeline.svg" width="760">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/pipeline.svg">
+    <img alt="Diagram of the Cortexel pipeline: twelve fail-closed stages from raw JSON request to deterministic SVG and a digest-bound FigureArtifactV1, with one structured-error channel feeding the agent repair loop" src="docs/diagrams/pipeline-light.svg" width="760">
+  </picture>
 </p>
 
 <p align="center"><a href="https://raw.githubusercontent.com/sepahead/cortexel/main/assets/figures/pipeline.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a></p>
 
-Architecture diagrams (custom SVG, brand palette):
+Architecture diagrams (custom SVG, dual-theme light/dark palette):
 
-- [`docs/diagrams/pipeline.svg`](./docs/diagrams/pipeline.svg) — the twelve fail-closed stages from raw request to honest figure artifact;
-- [`docs/diagrams/honesty-contract.svg`](./docs/diagrams/honesty-contract.svg) — the fail-closed provenance baseline and the fixed caption composition order;
-- [`docs/diagrams/nest-surfaces.svg`](./docs/diagrams/nest-surfaces.svg) — how NEST captures reach figures through the stable FigureRequestV1 lane and the legacy VizSpec lane;
-- [`docs/diagrams/engram-corpus-flow.svg`](./docs/diagrams/engram-corpus-flow.svg) — the receipt-bound Engram (Paper2Brain) corpus entity-graph flow.
+- [`docs/diagrams/pipeline-light.svg`](./docs/diagrams/pipeline-light.svg) / [`pipeline.svg`](./docs/diagrams/pipeline.svg) — the twelve fail-closed stages from raw request to honest figure artifact;
+- [`docs/diagrams/honesty-contract-light.svg`](./docs/diagrams/honesty-contract-light.svg) / [`honesty-contract.svg`](./docs/diagrams/honesty-contract.svg) — the fail-closed provenance baseline and the fixed caption composition order;
+- [`docs/diagrams/nest-surfaces-light.svg`](./docs/diagrams/nest-surfaces-light.svg) / [`nest-surfaces.svg`](./docs/diagrams/nest-surfaces.svg) — how NEST captures reach figures through the stable FigureRequestV1 lane and the legacy VizSpec lane;
+- [`docs/diagrams/engram-corpus-flow-light.svg`](./docs/diagrams/engram-corpus-flow-light.svg) / [`engram-corpus-flow.svg`](./docs/diagrams/engram-corpus-flow.svg) — the receipt-bound Engram (Paper2Brain) corpus entity-graph flow.
 
 ## Additive package surfaces
 

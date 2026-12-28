@@ -1,3 +1,3 @@
 # base: https://raw.githubusercontent.com/sepahead/cortexel/main/
 image	height	source	source_sha256
-pipeline.png	2646	docs/diagrams/pipeline.svg	f8e98702fb302d0b688dc9943e2938760ccac6090c320007c6e3cf6dc58428dc
+pipeline.png	2646	docs/diagrams/pipeline-light.svg	f68acf6bd0b3eea2d827583f28749d9eeea7d57382f9028aa77cfd7389f32764
